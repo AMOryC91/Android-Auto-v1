@@ -137,7 +137,9 @@ object SettingsBackupManager {
         "wait-for-wifi-before-wifi-direct" to ValueType.BOOLEAN,
         "wait-for-wifi-timeout" to ValueType.INT,
         "helper-connection-strategy" to ValueType.INT,
-        "bluetooth-manager-service-name" to ValueType.STRING
+        "bluetooth-manager-service-name" to ValueType.STRING,
+        "projection-display-type" to ValueType.INT,
+        "use-libusb" to ValueType.BOOLEAN
     )
 
     private val projectionRestartKeys = setOf(
@@ -158,7 +160,9 @@ object SettingsBackupManager {
         "inset-top",
         "inset-right",
         "inset-bottom",
-        "wifi-connection-mode"
+        "wifi-connection-mode",
+        "projection-display-type",
+        "use-libusb"
     )
 
     fun defaultFileName(): String {

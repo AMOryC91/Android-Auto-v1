@@ -202,6 +202,10 @@
     <string name="right_hand_drive_description">Benutzeroberfläche für Rechtsverkehr ausrichten</string>
     <string name="wireless_connection_settings">Kabellose Verbindung</string>
     <string name="category_graphic">Grafik</string>
+    <string name="projection_display">Projektions-Bildschirm</string>
+    <string name="projection_display_default">Hauptbildschirm</string>
+    <string name="projection_display_secondary">Zweitbildschirm / Externer Bildschirm</string>
+    <string name="projection_display_description">Auswahl, auf welchem Bildschirm die Android Auto Projektion gestartet werden soll (z.B. HDMI- oder DeX-Bildschirm).</string>
     <string name="custom_insets">Benutzerdefinierte Ränder</string>
     <string name="inset_top">Oben</string>
     <string name="inset_bottom">Unten</string>
@@ -534,8 +538,6 @@
     <string name="wifi_autostart_content">Verbunden mit %s. Tippen, um Android Auto zu starten.</string>
 
     <!-- New strings merged from 2.3.1 -->
-    <string name="use_native_ssl">Native SSL nutzen</string>
-    <string name="use_native_ssl_description">Nutze native OpenSSL Bibliothek (schneller auf alten Geräten). Neustart erforderlich.</string>
     <string name="bt_devices_selected">Geräte ausgewählt</string>
     <string name="bluetooth_adapter_label">Bluetooth-Adapter</string>
     <string name="bluetooth_adapter_description">Wähle den Bluetooth-Adapter/Controller für den Handshake aus. Nützlich bei Systemen mit zwei Bluetooth-Modulen.</string>
@@ -584,4 +586,6 @@
     <string name="reset_settings_discard_pending">Beim Zurücksetzen werden ungespeicherte Änderungen verworfen. Fortfahren?</string>
     <string name="settings_reset">Einstellungen auf Standardwerte zurückgesetzt</string>
     <string name="settings_reset_failed">Zurücksetzen der Einstellungen fehlgeschlagen: %1$s</string>
+    <string name="use_libusb">Nativen USB-Treiber nutzen</string>
+    <string name="use_libusb_description">Nutzt libusb für die USB-Verbindung. Deaktivieren, um die Android-Standard-USB-API zu nutzen.</string>
 </resources>
